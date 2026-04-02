@@ -62,13 +62,6 @@ I'm a data enthusiast passionate about uncovering patterns hidden in data and tr
 
 ---
 
-## 📈 GitHub Stats
-
-<div align="center">
-
-![Khader's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Abdulkhaderk&show_icons=true&theme=default&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Abdulkhaderk&layout=compact&theme=default&hide_border=true)
 
 </div>
 
@@ -76,16 +69,15 @@ I'm a data enthusiast passionate about uncovering patterns hidden in data and tr
 
 ## 📚 Currently Learning
 
-- Advanced SQL — window functions, query optimization
-- ML model interpretability (SHAP, feature importance)
-- Statistics for data science
+- different  ML models and their use cases 
+- Advanced probablilty and Statistics for data science
 
 ---
 
 <div align="center">
 
 *Open to data science / analyst internships and entry-level roles.*  
-**Let's connect →** [LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN) · [Email](mailto:your@email.com)
+**Let's connect →** [LinkedIn](https://linkedin.com/in/mak803) · [Email](mailto:abdulkhaderk803@gmail.com)
 
 </div>
 <!--
