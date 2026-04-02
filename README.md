@@ -5,7 +5,7 @@
 
 *Turning raw data into decisions that matter*
 
-[![LinkedIn](www.linkedin.com/in/mak803)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:Abdulkhaderk803@gmail.com)
 
 </div>
