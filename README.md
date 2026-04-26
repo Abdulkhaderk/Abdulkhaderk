@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Abdul Khader 👋
+# Hey, I'm Abdul Khader k 👋
 ### Aspiring Data Scientist & Analyst · Bengaluru, India
 
 *Turning raw data into decisions that matter*
